@@ -1,0 +1,102 @@
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 */
+/* Hallmark · macrostructure: Marquee Hero · genre: modern-minimal
+ * theme: studied-DNA (source: https://www.usehallmark.com/examples/tally/)
+ * paper: oklch(98.4% 0.005 258) · accent: oklch(54.0% 0.220 268) · companion: oklch(82.0% 0.180 130)
+ * display: Geist · body: Geist · mono: Geist Mono · italic: Instrument Serif
+ * nav: N5 Floating pill · footer: Ft5 Statement · studied: yes · DNA-source: url
+ */
+
+:root {
+  /* Paper / ink — cool-pastel band (Tally DNA) */
+  --color-paper-0: oklch(98.4% 0.005 258);
+  --color-paper-1: oklch(96.2% 0.010 258);
+  --color-paper-2: oklch(93.0% 0.015 258);
+  --color-paper-3: oklch(89.0% 0.020 258);
+
+  --color-ink-0: oklch(18.0% 0.030 258);
+  --color-ink-1: oklch(35.0% 0.025 258);
+  --color-ink-2: oklch(52.0% 0.018 258);
+  --color-ink-3: oklch(70.0% 0.012 258);
+
+  /* Accent — indigo with companion lime */
+  --color-accent: oklch(54.0% 0.220 268);
+  --color-accent-soft: oklch(72.0% 0.140 268);
+  --color-accent-tint: oklch(94.0% 0.040 268);
+  --color-companion: oklch(82.0% 0.180 130);
+  --color-warning: oklch(74.0% 0.180 50);
+  --color-success: oklch(68.0% 0.150 145);
+  --color-danger: oklch(58.0% 0.210 25);
+  --color-danger-tint: oklch(95.0% 0.035 25);
+
+  /* Focus ring */
+  --color-focus: oklch(46.0% 0.220 268);
+
+  /* Typography — Geist + Geist Mono + Instrument Serif */
+  --font-display: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-italic: "Instrument Serif", Georgia, serif;
+
+  /* Type scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 3.15rem;
+  --text-4xl: clamp(2rem, 6vw, 3.75rem);
+  --text-5xl: clamp(2.25rem, 5.2vw + 0.75rem, 4.65rem);
+
+  /* Spacing — 4pt scale */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 5rem;
+  --space-4xl: 7.5rem;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Lines */
+  --rule-hair: 1px solid color-mix(in oklch, var(--color-ink-0) 8%, transparent);
+  --rule-soft: 1px solid color-mix(in oklch, var(--color-ink-0) 14%, transparent);
+
+  /* Z-index scale */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* Easings + durations */
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-in: cubic-bezier(0.55, 0.06, 0.68, 0.19);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --dur-fast: 140ms;
+  --dur-mid: 240ms;
+  --dur-slow: 420ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 150ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 140ms !important;
+    scroll-behavior: auto !important;
+  }
+}
